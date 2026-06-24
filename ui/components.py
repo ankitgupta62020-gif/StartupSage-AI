@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
 from typing import Dict, Any, List
-from ui.styles import get_gradient_badge
 from utils.helpers import format_currency
 
 def render_metric_card(title: str, value: str, description: str, icon: str = "⚡"):
