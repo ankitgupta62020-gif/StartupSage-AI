@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Environment Variables & Keys
+.env
+
+# Local Databases
+*.db
+*.sqlite3
+
+# App specific
+reports/
+logs/
+
+# IDE / Editor config
+.vscode/
+.idea/
+.DS_Store
